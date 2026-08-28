@@ -14,7 +14,7 @@ Currently looking for full-time roles in **Data Science /ML Engineering / Applie
 
 ## Stack
 
-`Python` `PyTorch` `TensorFlow` `FastAPI` `Flask` `SQL` `Docker` `AWS` `Power BI`
+`Python` `C++` `NumPy` `Pandas` `Matplotlib` `Seaborn` `PyTorch` `TensorFlow` `FastAPI` `Flask` `SQL` `Docker` `Power BI` `MS Excel`
 
 ## Find me
 

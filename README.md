@@ -22,4 +22,4 @@ Currently looking for full-time roles in **Data Science /ML Engineering / Applie
 - 💼 LinkedIn: [yash-gupta-960084257](https://www.linkedin.com/in/yash-gupta-960084257)
 - 📫 yashxmgupta@gmail.com
 
-![Yash's GitHub Stats](https://github-readme-stats-self-seven-94.vercel.app/api?username=Yashgupta-01&show_icons=true)
+![Yash's GitHub Stats](https://github-readme-stats-self-seven-94.vercel.app/api?username=Yashgupta-01&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff)

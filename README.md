@@ -18,7 +18,7 @@ Currently looking for full-time roles in **Data Science /ML Engineering / Applie
 
 ## Find me
 
-- 🔗 Portfolio: [yashgupta-01.github.io/Portfolio2](https://yashgupta-01.github.io/Portfolio2/yash-portfolio-v2.html)
+- 🔗 Portfolio: [yashgupta-portfolio](https://my-portfolio-rp9w.vercel.app/)
 - 💼 LinkedIn: [yash-gupta-960084257](https://www.linkedin.com/in/yash-gupta-960084257)
 - 📫 yashxmgupta@gmail.com
 
